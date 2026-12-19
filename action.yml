@@ -43,4 +43,5 @@ runs:
         ./ci-release-tools/src/build_qt/ci-download-qt.sh qt-${{ inputs.qt-tag }}-${{ inputs.qt-flavor }}
         echo "$HOME/Qt/qt-${{ inputs.qt-tag }}-${{ inputs.qt-flavor }}/bin" >> $GITHUB_PATH
         echo "LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/Qt/qt-${{ inputs.qt-tag }}-${{ inputs.qt-flavor }}/lib/" >> $GITHUB_ENV
+        echo "QT6_DIR=$HOME/Qt/qt-${{ inputs.qt-tag }}-${{ inputs.qt-flavor }}" >> $GITHUB_ENV
         echo "qt-path=$HOME/Qt/qt-${{ inputs.qt-tag }}-${{ inputs.qt-flavor }}" >> $GITHUB_OUTPUT

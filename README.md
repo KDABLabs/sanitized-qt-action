@@ -24,6 +24,10 @@ Only "v6.11.0-beta2" supported currently.
 This accepts `asan`, `ubsan`, `tsan`, `debug` or `profile`. `asan` includes `lsan`.
 All of them, even `profile` have asserts enabled and are.
 
+## Environment
+
+The action adds Qt's `bin` to `PATH` and its `lib` to `LD_LIBRARY_PATH`, and sets `QT6_DIR` to it.
+
 ## Warning
 
 Use for CI purposes only, as all binaries are Qt developer builds, not suitable for production.
